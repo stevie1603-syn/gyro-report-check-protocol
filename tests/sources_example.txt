@@ -1,0 +1,5 @@
+# One URL or DOI per line. Lines starting with # are ignored.
+# A real DOI (VIL Core on Zenodo): expected PASS
+10.5281/zenodo.18262926
+# A DOI that does not exist: expected FAIL
+10.9999/fabricated.reference.2026.001
